@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "CalculatorApp",
+      "request": "launch",
+      "mainClass": "com.example.CalculatorApp",
+      "projectName": "javaFX_testing"
+    },
+    {
+      "name": "Run JavaFX Calculator (Maven)",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "cmd.exe",
+      "args": [
+        "/c",
+        "mvn",
+        "-q",
+        "javafx:run"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
